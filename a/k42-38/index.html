@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja"><ruby>遅<rt>おく</rt></ruby>れてごめんね。だいぶ<ruby>待<rt>ま</rt></ruby>ったでしょ？</p><p class="zh">抱歉遲到了，等很久了吧？</p></div></li><li data-i="2" class="n"><div><p lang="ja">ううん、<ruby>全然<rt>ぜんぜん</rt></ruby>。</p><p class="zh">沒有，完全沒有。</p></div></li><li data-i="3" class="n"><div><p lang="ja"><ruby>向<rt>む</rt></ruby>かいの<ruby>本屋<rt>ほんや</rt></ruby>、<ruby>見<rt>み</rt></ruby>てたから。おもしろい<ruby>本<rt>ほん</rt></ruby>があったよ。</p><p class="zh">我在逛對面的書店，看到一本有趣的書。</p></div></li><li data-i="4" class="n"><div><p lang="ja"><ruby>道<rt>みち</rt></ruby>、<ruby>混<rt>こ</rt></ruby>んでた？</p><p class="zh">路上很塞嗎？</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　k42-38</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="k42-38.mp3"></audio><script>const T=[[1,0.4,3.57],[2,6.74,8.25],[3,9.76,14.35],[4,18.94,20.52]];
+<audio id="a" preload="metadata" src="k42-38.mp3"></audio><script>const T=[[1,0.4,3.57],[2,6.74,8.63],[3,10.52,15.11],[4,19.7,21.28]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};
